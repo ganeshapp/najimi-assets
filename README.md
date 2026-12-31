@@ -2,7 +2,7 @@
 
 *A little more at home, every day.*
 
-Six courses, 180 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.
+Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.
 
 The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).
 
@@ -40,6 +40,76 @@ Lesson | What you’ll practise | Size
 [28 · An extra spring onion](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-28-r1.zip) | Plan a shared meal, buy the right amounts at a market and make a friendly request at the stall. | 12.7 MB
 [29 · Around a friend's table](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-29-r1.zip) | Arrive at someone's home, offer food without pressure and accept a second helping for later. | 12.5 MB
 [30 · See you at the usual place](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-30-r1.zip) | Welcome a new neighbour, bring them into a plan and talk about a place that feels like home. | 13.3 MB
+
+## Madrid · Spanish 1
+
+Lesson | What you’ll practise | Size
+---|---|---:
+[01 · A suitcase at the front door](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-01-r1.zip) | Meet a neighbour in Madrid, share your name and keep talking when the Spanish gets too quick. | 11.2 MB
+[02 · Two keys and a suitcase](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-02-r1.zip) | Ask which floor someone lives on, find the lift and work out what each key opens. | 11.3 MB
+[03 · Breakfast on the corner](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-03-r1.zip) | Order breakfast at the counter, choose what goes on your toast and offer to pay. | 11.3 MB
+[04 · Look for the green bench](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-04-r1.zip) | Ask for a nearby shop, follow two turns and use a landmark to check you're there. | 11.0 MB
+[05 · Who's last in the queue?](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-05-r1.zip) | Find your turn in a busy shop, ask for a quantity and check the price before you pay. | 11.4 MB
+[06 · Is this the right train?](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-06-r1.zip) | Ask how to get to Sol, buy a single ticket and check where to get off. | 11.1 MB
+[07 · The last two digits](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-07-r1.zip) | Exchange numbers, correct a misheard digit and let a friend know you've arrived. | 11.2 MB
+[08 · When the bookshop closes](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-08-r1.zip) | Talk about work, compare opening hours and find a time when you're both free. | 11.4 MB
+[09 · The tomatoes for tonight](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-09-r1.zip) | Make a shopping list, ask for ripe produce by weight and split the cost with a friend. | 11.6 MB
+[10 · The guitar by the door](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-10-r1.zip) | Introduce yourself to a friend's friend, agree on tapas to share and ask what's in a dish. | 11.3 MB
+[11 · Something you made](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-11-r1.zip) | Talk about what you like doing, ask about a skill and pay a specific compliment. | 11.5 MB
+[12 · A cloud over the park](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-12-r1.zip) | Talk about the weather, suggest a backup plan and tell someone you're running late. | 11.5 MB
+[13 · A quiet day upstairs](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-13-r1.zip) | Describe what hurts, say when it started and ask a pharmacist for help. | 11.6 MB
+[14 · A parcel on the wrong floor](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-14-r1.zip) | Answer the intercom, accept a delivery for a neighbour and clear up a mix-up politely. | 11.7 MB
+[15 · On the back of the bag](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-15-r1.zip) | Organise a Sunday picnic, divide up what to bring and suggest making the plan a regular one. | 11.7 MB
+[16 · Where I left the scarf](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-16-r1.zip) | Retrace yesterday's steps, describe something you've misplaced and arrange to collect it. | 11.5 MB
+[17 · One size up](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-17-r1.zip) | Ask to try something on, say how it fits and sort out an exchange. | 11.6 MB
+[18 · Just a little off the ends](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-18-r1.zip) | Book a haircut, move the appointment and explain exactly how much you want cut. | 11.5 MB
+[19 · Water under the sink](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-19-r1.zip) | Explain a problem at home, say how long it's been happening and arrange a visit around work. | 11.4 MB
+[20 · The stop across the road](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-20-r1.zip) | Check which bus to take, understand the direction of travel and tell a waiting friend where you are. | 11.5 MB
+[21 · Who's that in the picture?](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-21-r1.zip) | Introduce family members on a video call, describe people and say who takes after whom. | 11.7 MB
+[22 · A circle round the twelfth](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-22-r1.zip) | Ask about a date, plan a small birthday surprise and share out the jobs. | 11.7 MB
+[23 · I can come for a little while](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-23-r1.zip) | Invite someone along, soften a refusal and find a way to include them on their terms. | 11.9 MB
+[24 · A book with nothing in it](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-24-r1.zip) | Ask for a recommendation, compare two gifts and request a small extra at the till. | 11.9 MB
+[25 · The first page is already taken](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-25-r1.zip) | Wish someone a happy birthday, thank a group for a gift and suggest what to do next. | 12.1 MB
+[26 · A tiny guitar in the grass](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-26-r1.zip) | Report what you've found, check who it belongs to and arrange a safe handover. | 12.0 MB
+[27 · One day in Madrid](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-27-r1.zip) | Find out what a visitor enjoys, suggest a route and plan around a departure time. | 11.7 MB
+[28 · Who's coming on Sunday?](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-28-r1.zip) | Invite a group, check how many are coming and explain what to bring using the familiar forms you'll hear in Madrid. | 12.1 MB
+[29 · A street that isn't on the map](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-29-r1.zip) | Lead a small group, explain a detour and check everyone has caught up before you move on. | 12.1 MB
+[30 · This time you have the key](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-30-r1.zip) | Welcome a new neighbour, slow down without switching languages and make a first invitation feel easy to accept. | 12.7 MB
+
+## Tokyo · Japanese 1
+
+Lesson | What you’ll practise | Size
+---|---|---:
+[01 · The new neighbour](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-01-r1.zip) | Meet a neighbour, catch a name and ask to hear something again. | 10.5 MB
+[02 · Morning at the mailboxes](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-02-r1.zip) | Talk about where you're from, what you do and how much Japanese you speak. | 10.6 MB
+[03 · The corner with the red postbox](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-03-r1.zip) | Ask the way to the station, follow a turn and check which exit you're near. | 10.7 MB
+[04 · The smell of warm bread](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-04-r1.zip) | Ask what's inside, choose a pastry and order a drink to take away. | 10.6 MB
+[05 · Two coins in the tray](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-05-r1.zip) | Hear prices, count small items and pay at a till. | 10.7 MB
+[06 · The yellow train](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-06-r1.zip) | Check the destination, ask about a change of trains and get off at the right stop. | 10.7 MB
+[07 · The friend with the red bag](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-07-r1.zip) | Describe a person, introduce a friend and find a shared interest. | 10.5 MB
+[08 · Three seats at the counter](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-08-r1.zip) | Suggest lunch, talk about preferences and ask for a small change to a meal. | 10.5 MB
+[09 · A jacket with big pockets](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-09-r1.zip) | Browse a second-hand shop, ask to try something on and compare two choices. | 10.8 MB
+[10 · A bird on the handle](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-10-r1.zip) | Talk about changing weather, borrow an umbrella and promise to return it. | 10.9 MB
+[11 · A parcel for the third floor](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-11-r1.zip) | Answer an intercom, give a flat number and arrange where to leave a parcel. | 11.0 MB
+[12 · Two views of one corner](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-12-r1.zip) | Talk about a hobby, say when you do it and recognise a place in a photo. | 10.8 MB
+[13 · Sunday at four](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-13-r1.zip) | Ask about weekend plans, decline one day gently and agree on a time and place. | 10.8 MB
+[14 · Ten minutes behind](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-14-r1.zip) | Call ahead when you're late, change the meeting place and find someone in a crowd. | 11.2 MB
+[15 · When the shop lights come on](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-15-r1.zip) | Ask to sketch a shop, notice an evening routine and suggest showing two pictures together. | 11.3 MB
+[16 · Two blue umbrellas](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-16-r1.zip) | Return something you borrowed, tell two similar things apart and thank someone for a past favour. | 10.9 MB
+[17 · A light under the door](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-17-r1.zip) | Ask about someone's working day, tell opening hours from days off and agree on a short visit. | 10.5 MB
+[18 · The last dryer](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-18-r1.zip) | Ask how a machine works, follow a short sequence and check whether there's time for one more load. | 10.5 MB
+[19 · A different voice on the phone](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-19-r1.zip) | Say where it hurts, give a reason for cancelling and ask to speak to a pharmacist. | 10.8 MB
+[20 · The first appointment](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-20-r1.zip) | Call a clinic, say when a symptom started and help someone pinpoint a pain. | 10.6 MB
+[21 · You can call me Maya](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-21-r1.zip) | Check in on a friend, offer a small favour and switch to casual speech by invitation. | 10.6 MB
+[22 · Back by four](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-22-r1.zip) | Borrow a bicycle, find out where the key is and agree on a deadline. | 10.9 MB
+[23 · A flat on the way home](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-23-r1.zip) | Describe a problem at a repair shop, ask what it will cost and let someone know you'll be late. | 10.9 MB
+[24 · The bird on page one](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-24-r1.zip) | Report a lost item at the station, give identifying details and check where to collect it. | 11.3 MB
+[25 · Just come as you are](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-25-r1.zip) | Invite a friend home, offer to bring something and use the little greetings that go with a visit. | 10.7 MB
+[26 · Noodles for two](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-26-r1.zip) | Suggest making dinner from what you have, ask someone to pass things and thank your host on the way out. | 10.9 MB
+[27 · The baker's handwriting](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-27-r1.zip) | Give a specific compliment, ask before taking a picture and recognise a polite limit on permission. | 11.1 MB
+[28 · Room for six](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-28-r1.zip) | Ask to use a space, arrange things in pairs and negotiate a time to set up. | 10.9 MB
+[29 · The manager in the picture](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-29-r1.zip) | Adjust a display together, point out what changed between two pictures and join in a neighbour's joke. | 11.0 MB
+[30 · The usual place](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-30-r1.zip) | Welcome a new neighbour, make a plan in familiar shorthand and help someone else find the place you know by heart. | 11.7 MB
 
 ## Seoul · Korean 1
 
