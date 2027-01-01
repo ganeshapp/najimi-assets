@@ -2,7 +2,9 @@
 
 *A little more at home, every day.*
 
-Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.
+Eleven courses, 330 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.
+
+Use Najimi 1.6 or later for Level 2 in Tokyo, Shanghai and Madrid. Each story continues from Level 1, with earlier phrases woven into new conversations.
 
 Shanghai Level 1 has new Mandarin voices and more space between speakers. Use Najimi 1.3 or later for these ZIPs. [First-edition audio for older versions](https://github.com/ganeshapp/najimi-assets/releases/tag/najimi-v1).
 
@@ -43,6 +45,41 @@ Lesson | What you’ll practise | Size
 [29 · Around a friend's table](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-29-r2.zip) | Arrive at someone's home, offer food without pressure and accept a second helping for later. | 12.4 MB
 [30 · See you at the usual place](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-30-r2.zip) | Welcome a new neighbour, bring them into a plan and talk about a place that feels like home. | 13.4 MB
 
+## Shanghai · Mandarin 2 · A map of our own
+
+Lesson | What you’ll practise | Size
+---|---|---:
+[01 · A name under the awning](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-01-r1.zip) | Bring someone into a group, repair a mix-up and give a newcomer a real choice. | 12.9 MB
+[02 · After the moving van](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-02-r1.zip) | Sort household rubbish, ask about collection times and offer help with a bulky item. | 12.2 MB
+[03 · The last two pancakes](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-03-r1.zip) | Join a breakfast queue, work out who's next and change an order before it's too late. | 11.8 MB
+[04 · A wheel that clicks](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-04-r1.zip) | Explain a recurring fault, check a repair estimate and agree what should happen before work starts. | 11.9 MB
+[05 · A morning off](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-05-r1.zip) | Describe how a pain changes, follow a clinic queue and ask for time off without oversharing. | 11.7 MB
+[06 · A name on the invoice](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-06-r1.zip) | Ask for an invoice, spot the wrong company name and follow up without sounding cross. | 12.6 MB
+[07 · The word on the window](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-07-r1.zip) | Ask about a local expression, check when it fits and find a way to remember it. | 12.3 MB
+[08 · An address in pencil](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-08-r1.zip) | Propose a shared project, divide up the work and make a promise you can keep. | 12.0 MB
+[09 · Out of the frame](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-09-r1.zip) | Ask permission for a photograph, respect a refusal and offer a more private alternative. | 12.7 MB
+[10 · Three days on the line](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-10-r1.zip) | Talk about damp weather, borrow equipment and negotiate a return time. | 11.4 MB
+[11 · A spare button](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-11-r1.zip) | Describe a small clothing repair, specify the details that matter and check a collection slip. | 11.8 MB
+[12 · The wrong colour twice](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-12-r1.zip) | Request a refund, arrange a collection and make sure the right parcel leaves. | 11.8 MB
+[13 · An evening to keep](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-13-r1.zip) | Clarify a deadline, suggest a trade-off and protect an evening you've promised to a friend. | 12.3 MB
+[14 · Let me finish first](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-14-r1.zip) | Ask for useful corrections, buy time mid-sentence and explain a word you can't remember. | 11.7 MB
+[15 · Beyond the postcard](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-15-r1.zip) | Tell a story about home, respond to homesickness and offer company without taking over. | 12.5 MB
+[16 · A quieter night](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-16-r1.zip) | Describe a recurring disturbance, make a tactful request and agree a trial solution. | 12.2 MB
+[17 · A train before sunrise](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-17-r1.zip) | Coordinate a family visit, check a station carefully and arrange a fallback meeting point. | 12.7 MB
+[18 · Who gets the bill?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-18-r1.zip) | Offer hospitality, insist once without arguing and settle a meal with a future invitation. | 11.8 MB
+[19 · A bench halfway there](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-19-r1.zip) | Compare routes, ask about step-free access and adapt a day out to someone's energy. | 12.4 MB
+[20 · A bag for the journey](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-20-r1.zip) | Choose a small gift, explain how to keep it and say goodbye without cutting someone short. | 11.8 MB
+[21 · One session before joining](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-21-r1.zip) | Talk about swimming skills, check membership conditions and request a trial without signing up. | 11.8 MB
+[22 · The locker that won't open](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-22-r1.zip) | Ask staff for help, prove a locker is yours and check that you've got everything. | 12.0 MB
+[23 · Another year by the window](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-23-r1.zip) | Negotiate a lease renewal, ask for a repair and confirm an agreement in writing. | 11.6 MB
+[24 · A surprise in the filling](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-24-r1.zip) | Check what goes into a dish, share a meal and sort out the bill with a friend. | 12.7 MB
+[25 · One cat, two dinners](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-25-r1.zip) | Renegotiate a favour, ask permission to hand over a key and prevent a misunderstanding. | 12.3 MB
+[26 · Blue on the screen](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-26-r1.zip) | Order a sample, compare it with the original and agree on a price before ordering more. | 12.1 MB
+[27 · The lane everyone misses](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-27-r1.zip) | Find out where somebody lost their way, retrace their steps and replace a confusing direction. | 11.9 MB
+[28 · Room for eight](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-28-r1.zip) | Ask to use a shared space, negotiate a backup plan and invite people without overbooking. | 12.2 MB
+[29 · The walk that starts indoors](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-29-r1.zip) | Give a group an update, make space for a quiet participant and keep people together on a walk. | 12.9 MB
+[30 · The other side of the creek](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/zh2-30-r1.zip) | Keep a promise, respond to a suggestion and turn a shared memory into a new invitation. | 13.6 MB
+
 ## Madrid · Spanish 1
 
 Lesson | What you’ll practise | Size
@@ -78,6 +115,41 @@ Lesson | What you’ll practise | Size
 [29 · A street that isn't on the map](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-29-r1.zip) | Lead a small group, explain a detour and check everyone has caught up before you move on. | 12.1 MB
 [30 · This time you have the key](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/es1-30-r1.zip) | Welcome a new neighbour, slow down without switching languages and make a first invitation feel easy to accept. | 12.7 MB
 
+## Madrid · Spanish 2 · Radio Delicias
+
+Lesson | What you’ll practise | Size
+---|---|---:
+[01 · Is that seat taken?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-01-r1.zip) | Join a group already in conversation, ask what you missed and bring someone else in. | 11.4 MB
+[02 · The wrong side of the gate](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-02-r1.zip) | Explain a problem with a travel card, follow instructions and tell a friend how far you've got. | 11.1 MB
+[03 · The first night without a blanket](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-03-r1.zip) | Describe a flat as it used to be, compare it with today and ask a landlord to confirm an arrangement in writing. | 11.7 MB
+[04 · Between nine and one](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-04-r1.zip) | Negotiate a time window, leave instructions with someone you trust and pass on a change of plan. | 11.3 MB
+[05 · A pocket full of paper](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-05-r1.zip) | Explain an accident with the washing, read a care label aloud and offer to put things right. | 11.4 MB
+[06 · What looks good today?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-06-r1.zip) | Ask a market trader for advice, order fish prepared a certain way and check what you still need. | 11.6 MB
+[07 · A place at the table](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-07-r1.zip) | Check a guest's needs without making a fuss, offer help in the kitchen and welcome someone with a second helping. | 11.5 MB
+[08 · What do I owe you?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-08-r1.zip) | Split a shared expense, spot a double charge and accept a small act of generosity. | 11.6 MB
+[09 · The missing second page](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-09-r1.zip) | Explain why you're at an appointment, distinguish the original from a copy and correct a detail before you sign. | 11.8 MB
+[10 · One place in the slow lane](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-10-r1.zip) | Ask about a class, put your name on a waiting list and respond to a last-minute offer. | 11.8 MB
+[11 · A word on the tip of your tongue](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-11-r1.zip) | Describe something whose name you can't remember, check you've understood a correction and ask for a word to be written down. | 11.6 MB
+[12 · Can you hear me now?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-12-r1.zip) | Handle a patchy video call, check what a client wants and agree on a realistic deadline. | 12.1 MB
+[13 · Could we swap Saturdays?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-13-r1.zip) | Ask a colleague to swap shifts, explain a family commitment and confirm the new arrangement. | 11.5 MB
+[14 · One conversation at a time](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-14-r1.zip) | Notice when a friend goes quiet, ask what would help and make space for a different opinion. | 11.5 MB
+[15 · What the voice note left out](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-15-r1.zip) | Clear up a misunderstanding, explain what you meant and make a better plan for next time. | 11.7 MB
+[16 · The shop that used to be there](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-16-r1.zip) | Talk about how a street has changed, ask about childhood routines and tell a short story about one particular day. | 11.8 MB
+[17 · A click with every turn](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-17-r1.zip) | Describe an intermittent mechanical fault, ask for an estimate and arrange to collect a repair. | 11.8 MB
+[18 · Two seats to Toledo](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-18-r1.zip) | Compare departure times, ask for nearby seats and handle a change of departure platform. | 11.8 MB
+[19 · Two beds, one booking](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-19-r1.zip) | Explain a booking mix-up, compare alternatives and ask for a solution without sounding confrontational. | 11.8 MB
+[20 · A favour for a stranger](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-20-r1.zip) | Offer help without taking over, explain how to use a machine and turn a one-off favour into an invitation. | 11.7 MB
+[21 · It only hurts when I bend it](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-21-r1.zip) | Arrange a visit, describe where and when something hurts and check you've understood the follow-up. | 11.9 MB
+[22 · The small print](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-22-r1.zip) | Compare glasses, say exactly what feels uncomfortable and ask for a small adjustment. | 11.6 MB
+[23 · A wallet with a torn corner](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-23-r1.zip) | Retrace a journey, describe a lost item precisely and check what you need to bring to collect it. | 11.8 MB
+[24 · Just a little quieter](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-24-r1.zip) | Raise a noise problem, respond without getting defensive and negotiate quiet hours that work for both sides. | 12.5 MB
+[25 · One empty wall](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-25-r1.zip) | Ask for the floor, disagree with a suggestion constructively and check what a group actually agreed to. | 11.8 MB
+[26 · What fits into an hour?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-26-r1.zip) | Introduce yourself through a mutual friend, pitch an idea briefly and negotiate how much of a project you can take on. | 11.9 MB
+[27 · Only my hands](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-27-r1.zip) | Ask for permission before recording, set limits on what may be shared and agree on a way to check the finished piece. | 11.8 MB
+[28 · The caller from Delicias](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-28-r1.zip) | Give a short public invitation, ask a question on someone else's behalf and make it clear who's welcome. | 11.8 MB
+[29 · What if it pours?](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-29-r1.zip) | Talk through a weather forecast, ask to borrow a space and make a change of venue clear to someone on the way. | 12.2 MB
+[30 · A seat at the piano](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/es2-30-r1.zip) | Encourage somebody through a tricky first attempt, admit what makes you nervous and take the first step towards an old ambition. | 12.5 MB
+
 ## Tokyo · Japanese 1
 
 Lesson | What you’ll practise | Size
@@ -112,6 +184,41 @@ Lesson | What you’ll practise | Size
 [28 · Room for six](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-28-r1.zip) | Ask to use a space, arrange things in pairs and negotiate a time to set up. | 10.9 MB
 [29 · The manager in the picture](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-29-r1.zip) | Adjust a display together, point out what changed between two pictures and join in a neighbour's joke. | 11.0 MB
 [30 · The usual place](https://github.com/ganeshapp/najimi-assets/releases/download/spanish-japanese-1-v1/ja1-30-r1.zip) | Welcome a new neighbour, make a plan in familiar shorthand and help someone else find the place you know by heart. | 11.7 MB
+
+## Tokyo · Japanese 2 · Room at the table
+
+Lesson | What you’ll practise | Size
+---|---|---:
+[01 · Just in time for the last song](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-01-r1.zip) | Introduce two people, tell a story in sequence and invite a neighbour to walk home with you. | 10.5 MB
+[02 · The little red sticker](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-02-r1.zip) | Read a discount sign aloud, distinguish two kinds of milk and split the shopping at the till. | 10.3 MB
+[03 · A box full of spoons](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-03-r1.zip) | Explain what you've already done, ask for help with a small job and offer to take home leftovers. | 10.1 MB
+[04 · The slip behind the door](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-04-r1.zip) | Understand a missed delivery, choose a time window and fix an address over the phone. | 10.5 MB
+[05 · The wrong attachment](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-05-r1.zip) | Admit a small mistake at work, request a replacement and agree on a realistic deadline. | 10.5 MB
+[06 · A platform full of people](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-06-r1.zip) | Ask about a disruption, choose another route and send a realistic arrival estimate. | 10.4 MB
+[07 · Just above the eyebrows](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-07-r1.zip) | Ask for a walk-in haircut, specify how much to take off and make a small correction in the mirror. | 10.4 MB
+[08 · An empty pocket](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-08-r1.zip) | Retrace your steps, report a missing card and distinguish a temporary stop from a replacement. | 10.6 MB
+[09 · The last train fare](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-09-r1.zip) | Ask a friend to cover a small shortfall, confirm exactly how much you owe and say where something turned up. | 10.3 MB
+[10 · One sleeve too long](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-10-r1.zip) | Explain a problem with a purchase, ask about an exchange and arrange to collect an order. | 10.4 MB
+[11 · A wet patch under the sink](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-11-r1.zip) | Report a leak precisely, describe when it happens and arrange access for a repair. | 10.8 MB
+[12 · A little quieter after ten](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-12-r1.zip) | Raise a delicate problem, check a misunderstanding and agree on a considerate change. | 10.9 MB
+[13 · The key on the wooden tag](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-13-r1.zip) | Ask about towel hire at a neighbourhood bathhouse, check a house rule and arrange where to meet afterwards. | 10.5 MB
+[14 · When the wind picks up](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-14-r1.zip) | Describe recurring symptoms, ask about an unfamiliar box on a form and explain what makes a problem worse. | 10.9 MB
+[15 · Two bags at the pharmacy](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-15-r1.zip) | Hand over a prescription, bring up a concern and ask someone to mark information you want to remember. | 11.0 MB
+[16 · When the nursery calls](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-16-r1.zip) | Offer to cover a meeting, find out what needs doing and pass on the outcome without adding pressure. | 10.9 MB
+[17 · A second opinion](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-17-r1.zip) | Compare costs, disagree tactfully and turn feedback into a concrete decision. | 10.6 MB
+[18 · An invitation with a way out](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-18-r1.zip) | Sound out weekend plans, admit a worry and offer a less demanding option. | 10.7 MB
+[19 · Room for one more in the picture](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-19-r1.zip) | Choose a gentler route, ask the group to pause and offer to take a photo for someone. | 10.5 MB
+[20 · A recipe with pictures](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-20-r1.zip) | Describe the kind of book you're after, ask a friend for a recommendation and suggest sharing a meal. | 10.9 MB
+[21 · Something with bigger print](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-21-r1.zip) | Ask for a library card, check a borrowing limit and find out how to return something after hours. | 11.0 MB
+[22 · The notice by the lift](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-22-r1.zip) | Read a recurring schedule, enquire about a group and ask someone to slow down without losing the conversation. | 10.8 MB
+[23 · The room at the end of the hall](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-23-r1.zip) | Enquire about room hire, check what's included and negotiate how long you'll need. | 11.1 MB
+[24 · A call across time zones](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-24-r1.zip) | Check whether it's a good time to talk, handle a broken connection and explain why an ordinary dish matters. | 10.9 MB
+[25 · A second name for peanuts](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-25-r1.zip) | Check what a guest can eat, find an ingredient on a label and leave a decision to the person concerned. | 11.1 MB
+[26 · Six ways to split it](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-26-r1.zip) | Keep a personal purchase separate, work out a fair split and check a payment has gone through. | 10.7 MB
+[27 · The other side of the building](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-27-r1.zip) | Use a landmark to find out where a caller is, talk them round to the right entrance and let them in. | 11.0 MB
+[28 · Room for dessert](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-28-r1.zip) | Invite someone to give a toast, say exactly what you like about a dish and turn down seconds warmly. | 11.3 MB
+[29 · A chip on the rim](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-29-r1.zip) | Share out the clearing up, spot a damaged item and report it without guessing who's responsible. | 11.3 MB
+[30 · Someone to show around](https://github.com/ganeshapp/najimi-assets/releases/download/tokyo-shanghai-madrid-2-v1/ja2-30-r1.zip) | Describe how a place has come to feel familiar, tell someone about an upcoming visit and offer to show a guest around. | 11.7 MB
 
 ## Seoul · Korean 1
 
