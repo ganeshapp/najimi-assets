@@ -4,42 +4,44 @@
 
 Eight courses, 240 half-hour conversations. [Get the Android app](https://github.com/ganeshapp/najimi/releases/latest) or download individual lessons below. Each ZIP holds chaptered audio, reference cards and short pronunciation clips. You can import a saved ZIP from the corresponding lesson’s menu in Najimi.
 
+Shanghai Level 1 has new Mandarin voices and more space between speakers. Use Najimi 1.3 or later for these ZIPs. [First-edition audio for older versions](https://github.com/ganeshapp/najimi-assets/releases/tag/najimi-v1).
+
 The [catalog](catalog.json) lists file sizes, checksums and earlier lessons to revisit. Korean Level 1 uses the original [Life in Korea V3 recordings](https://github.com/ganeshapp/teum-assets/releases/tag/life-in-korea-v3).
 
 ## Shanghai · Mandarin 1
 
 Lesson | What you’ll practise | Size
 ---|---|---:
-[01 · The desk by the window](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-01-r1.zip) | Greet a new colleague, exchange names and tell someone when you need a little Mandarin help. | 10.6 MB
-[02 · Hold the lift](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-02-r1.zip) | Meet your neighbour, say which floor you live on and find out where someone comes from. | 11.4 MB
-[03 · Breakfast on the corner](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-03-r1.zip) | Order breakfast at a Shanghai pancake stall, choose fillings and ask how much it costs. | 10.8 MB
-[04 · The platform opposite](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-04-r1.zip) | Check a destination, count stops and agree on the right exit. | 11.3 MB
-[05 · One lane too far](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-05-r1.zip) | Ask for a shop, follow a route and check which entrance to use. | 11.3 MB
-[06 · Whose code is it?](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-06-r1.zip) | Buy fruit, understand a price and handle a phone payment that stalls. | 11.4 MB
-[07 · Noodles at noon](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-07-r1.zip) | Invite someone to lunch, ask about ingredients and change an order. | 11.3 MB
-[08 · A meeting on the move](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-08-r1.zip) | Set a time, add a colleague on WeChat and explain a room change. | 11.5 MB
-[09 · The bike in the courtyard](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-09-r1.zip) | Talk about hobbies, ask how often and discover a shared interest. | 11.8 MB
-[10 · A puddle by the fridge](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-10-r1.zip) | Describe a fault, arrange a visit with property management and check who pays. | 11.8 MB
-[11 · A red scarf in the crowd](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-11-r1.zip) | Describe someone, recognise a friend of a friend and check a name politely. | 11.7 MB
-[12 · The parcel at the gate](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-12-r1.zip) | Confirm a delivery address, arrange a drop-off and collect a parcel. | 12.3 MB
-[13 · Saturday by the river](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-13-r1.zip) | Ask about weekend plans, invite a neighbour along and settle on a meeting point. | 11.8 MB
-[14 · That colour suits you](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-14-r1.zip) | Compliment someone, accept praise and offer to return a kindness. | 11.8 MB
-[15 · A jacket for the ride](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-15-r1.zip) | Try something on, compare sizes and exchange a purchase. | 11.6 MB
-[16 · Rain on the handlebars](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-16-r1.zip) | Talk about Shanghai's rainy season, make a backup plan and suggest changing a date. | 11.6 MB
-[17 · The last three seats](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-17-r1.zip) | Choose a screening, understand seat numbers and find friends in a dark cinema. | 11.8 MB
-[18 · Two roads, one pickup](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-18-r1.zip) | Tell a driver where to meet, describe your side of the road and change the drop-off. | 12.0 MB
-[19 · A flat near the metro](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-19-r1.zip) | Describe the home you're looking for, ask about rent and check what a deposit covers. | 12.0 MB
-[20 · A quiet voice on the phone](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-20-r1.zip) | Describe how you feel, ask a pharmacist about a medicine and request written instructions. | 12.1 MB
-[21 · The usual place](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-21-r1.zip) | Recognise a familiar invitation, tell someone to stop and describe an injury at a clinic. | 12.1 MB
-[22 · Across the Huangpu](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-22-r1.zip) | Suggest a different way across town, check a route at the pier and ask a stranger to take a photo. | 12.2 MB
-[23 · The picture on the lock screen](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-23-r1.zip) | Retrace your steps, report a lost phone and show that something belongs to you. | 12.3 MB
-[24 · A different Shanghai station](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-24-r1.zip) | Talk about a place you've visited, spot the wrong station and ask to change a train ticket. | 12.4 MB
-[25 · A lane in an old photograph](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-25-r1.zip) | Ask about someone's past, follow a local expression and tell a story about how a place has changed. | 12.8 MB
-[26 · A bill that doubled](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-26-r1.zip) | Explain an unexpected charge, compare phone plans and check what renews automatically. | 12.5 MB
-[27 · A key and a small favour](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-27-r1.zip) | Ask a friend for help, set a limit on what you can do and check a set of instructions. | 12.5 MB
-[28 · An extra spring onion](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-28-r1.zip) | Plan a shared meal, buy the right amounts at a market and make a friendly request at the stall. | 12.7 MB
-[29 · Around a friend's table](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-29-r1.zip) | Arrive at someone's home, offer food without pressure and accept a second helping for later. | 12.5 MB
-[30 · See you at the usual place](https://github.com/ganeshapp/najimi-assets/releases/download/najimi-v1/zh1-30-r1.zip) | Welcome a new neighbour, bring them into a plan and talk about a place that feels like home. | 13.3 MB
+[01 · The desk by the window](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-01-r2.zip) | Greet a new colleague, exchange names and tell someone when you need a little Mandarin help. | 10.5 MB
+[02 · Hold the lift](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-02-r2.zip) | Meet your neighbour, say which floor you live on and find out where someone comes from. | 11.2 MB
+[03 · Breakfast on the corner](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-03-r2.zip) | Order breakfast at a Shanghai pancake stall, choose fillings and ask how much it costs. | 10.8 MB
+[04 · The platform opposite](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-04-r2.zip) | Check a destination, count stops and agree on the right exit. | 11.2 MB
+[05 · One lane too far](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-05-r2.zip) | Ask for a shop, follow a route and check which entrance to use. | 11.1 MB
+[06 · Whose code is it?](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-06-r2.zip) | Buy fruit, understand a price and handle a phone payment that stalls. | 11.2 MB
+[07 · Noodles at noon](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-07-r2.zip) | Invite someone to lunch, ask about ingredients and change an order. | 11.4 MB
+[08 · A meeting on the move](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-08-r2.zip) | Set a time, add a colleague on WeChat and explain a room change. | 11.5 MB
+[09 · The bike in the courtyard](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-09-r2.zip) | Talk about hobbies, ask how often and discover a shared interest. | 11.6 MB
+[10 · A puddle by the fridge](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-10-r2.zip) | Describe a fault, arrange a visit with property management and check who pays. | 12.0 MB
+[11 · A red scarf in the crowd](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-11-r2.zip) | Describe someone, recognise a friend of a friend and check a name politely. | 11.8 MB
+[12 · The parcel at the gate](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-12-r2.zip) | Confirm a delivery address, arrange a drop-off and collect a parcel. | 11.9 MB
+[13 · Saturday by the river](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-13-r2.zip) | Ask about weekend plans, invite a neighbour along and settle on a meeting point. | 11.6 MB
+[14 · That colour suits you](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-14-r2.zip) | Compliment someone, accept praise and offer to return a kindness. | 11.5 MB
+[15 · A jacket for the ride](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-15-r2.zip) | Try something on, compare sizes and exchange a purchase. | 11.7 MB
+[16 · Rain on the handlebars](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-16-r2.zip) | Talk about Shanghai's rainy season, make a backup plan and suggest changing a date. | 11.8 MB
+[17 · The last three seats](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-17-r2.zip) | Choose a screening, understand seat numbers and find friends in a dark cinema. | 11.7 MB
+[18 · Two roads, one pickup](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-18-r2.zip) | Tell a driver where to meet, describe your side of the road and change the drop-off. | 12.0 MB
+[19 · A flat near the metro](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-19-r2.zip) | Describe the home you're looking for, ask about rent and check what a deposit covers. | 11.8 MB
+[20 · A quiet voice on the phone](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-20-r2.zip) | Describe how you feel, ask a pharmacist about a medicine and request written instructions. | 12.1 MB
+[21 · The usual place](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-21-r2.zip) | Recognise a familiar invitation, tell someone to stop and describe an injury at a clinic. | 11.9 MB
+[22 · Across the Huangpu](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-22-r2.zip) | Suggest a different way across town, check a route at the pier and ask a stranger to take a photo. | 12.4 MB
+[23 · The picture on the lock screen](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-23-r2.zip) | Retrace your steps, report a lost phone and show that something belongs to you. | 12.6 MB
+[24 · A different Shanghai station](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-24-r2.zip) | Talk about a place you've visited, spot the wrong station and ask to change a train ticket. | 12.4 MB
+[25 · A lane in an old photograph](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-25-r2.zip) | Ask about someone's past, follow a local expression and tell a story about how a place has changed. | 12.6 MB
+[26 · A bill that doubled](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-26-r2.zip) | Explain an unexpected charge, compare phone plans and check what renews automatically. | 12.3 MB
+[27 · A key and a small favour](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-27-r2.zip) | Ask a friend for help, set a limit on what you can do and check a set of instructions. | 13.2 MB
+[28 · An extra spring onion](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-28-r2.zip) | Plan a shared meal, buy the right amounts at a market and make a friendly request at the stall. | 12.7 MB
+[29 · Around a friend's table](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-29-r2.zip) | Arrive at someone's home, offer food without pressure and accept a second helping for later. | 12.4 MB
+[30 · See you at the usual place](https://github.com/ganeshapp/najimi-assets/releases/download/shanghai-mandarin-1-v2/zh1-30-r2.zip) | Welcome a new neighbour, bring them into a plan and talk about a place that feels like home. | 13.4 MB
 
 ## Madrid · Spanish 1
 
